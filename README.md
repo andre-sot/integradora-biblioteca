@@ -35,8 +35,11 @@ El servicio auxiliar evalua la seccion o genero del libro (sin importar mayuscul
 
 ### Endpoint del Servicio Auxiliar
 
-* `GET /api/multa?seccion=...&genero=...&anio=...&dias=...` -> calcula y devuelve un objeto JSON con `seccion`, `dias`, `multaPorDia` y `multaTotal`.
+### Endpoint del Servicio Auxiliar
 
+* `GET /api/multa?genero=Realismo%20magico&anio=1967` -> ejemplo real utilizado por la API principal; devuelve `seccion`, `dias` (por defecto `1`), `multaPorDia` y `multaTotal`.
+* `GET /api/multa?seccion=Ciencia&dias=3` -> permite consultar directamente por seccion y numero de dias de atraso (todos los parametros son opcionales; si no se envian, usa `General` y `1` dia).
+  
 ---
 
 ## Endpoints del Servicio Principal (`integr-api`)
