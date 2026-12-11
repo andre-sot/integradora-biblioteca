@@ -32,7 +32,7 @@ public class ClienteApi {
 
     // -> LA LINEA QUE CAMBIAS: la URL de TU api.
     //    En local es localhost. Ya desplegada, aqui va la de Railway.
-    public static final String URL_BASE = "http://localhost:8080";
+    public static final String URL_BASE = "https://integr-api-production.up.railway.app";
 
     private final HttpClient cliente = HttpClient.newHttpClient();
 

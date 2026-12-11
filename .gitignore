@@ -1,8 +1,8 @@
-# Secretos del bot (prohibido subirlos a GitHub)
+# 
 token.txt
 credenciales.txt
 
-# Compilados y archivos temporales
+# 
 target/
 *.class
 *.jar
